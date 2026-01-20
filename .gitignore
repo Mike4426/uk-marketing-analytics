@@ -1,9 +1,22 @@
-/.venv/
+# Python
+__pycache__/
 /__pycache__/
+
+.venv/
+venv/
+env/
+/.venv/
 *.pyc
 .ipynb_checkpoints/
 /uk_marketing.db
 
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
 # Raw data (keep folder with .gitkeep)
 /data/raw/*
 !/data/raw/.gitkeep
+
