@@ -115,6 +115,17 @@ README.md
 
 ---
 
+## Environment Setup
+Tested with Python 3.12.8.
+
+```
+python -m venv .venv
+.\.venv\Scripts\activate
+python -m pip install -r requirements.txt
+```
+
+---
+
 ## Key Takeaway
 Optimising marketing performance requires shifting focus from short-term acquisition metrics to long-term customer value. Channels that appear efficient at acquisition can materially underperform once customer quality and retention are considered.
 
